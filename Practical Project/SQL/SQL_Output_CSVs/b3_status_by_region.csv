@@ -1,0 +1,13 @@
+Region,OrderStatus,orders
+East,Cancelled,19
+East,Completed,87
+East,Returned,11
+North,Cancelled,8
+North,Completed,139
+North,Returned,9
+South,Cancelled,15
+South,Completed,49
+South,Returned,5
+West,Cancelled,12
+West,Completed,137
+West,Returned,9

@@ -1,0 +1,71 @@
+EXECUTIVE SUMMARY
+Unlocking Revenue: Identifying Bottlenecks in Regional Sales Pipeline
+Dataset: RegionalSales2025.csv (500 orders, Jan-Dec 2025)
+Note: "Sales" means Completed orders only. Revenue loss = Cancelled + Returned orders.
+------------------------------------------------------------
+
+1. HEADLINE NUMBERS
+- Total Completed Sales ........ 276,502 (from 412 completed orders)
+- Total Cancellations .......... 54 orders (10.8% of all 500 orders)
+- Total Returns ................ 34 orders (6.8%)
+- Average Order Value .......... 671.12 per completed order
+- Most Returned Product ........ Bluetooth Speaker (5 returns)
+
+2. KEY INSIGHTS
+
+a) Which region is underperforming?
+   SOUTH is the weakest region.
+   - Only 69 orders (13.8% of volume) and 27,405 in completed sales (about 10% of total).
+   - Highest cancellation rate: 21.7% (more than 1 in 5 orders is cancelled).
+   - Cancelled + Returned orders are worth 13,157, which is about 48% of what South
+     actually sold. In North this figure is only about 10%.
+   EAST is the second problem region: 16.2% cancellation rate and the highest return rate (9.4%).
+   NORTH and WEST are healthy. Together they bring about 71% of completed sales
+   (North 99,604 and West 98,023).
+
+b) Where is the revenue loss?
+   - Top 3 regions by revenue loss: West 17,441 | East 14,658 | South 13,157.
+     West is high only because it is a big region (its loss is just 18% of its sales).
+     East and South lose a much larger share of their sales.
+   - Top 3 products by revenue loss: Smartphone 12,211 | Tablet 7,699 | Sofa Set 5,419.
+     High-priced items cause the biggest loss when an order fails.
+
+c) Are certain agents associated with more cancellations?
+   Yes. Cancellation rate is highest for agents in South and East:
+   - Suresh Iyer (South) 25.0% and Karthik Reddy (South) 25.0%
+   - Neha Roy (East) 21.4% and Rahul Das (East) 20.0%
+   Best agents have only about 3% cancellations: Rohan Verma and Vikram Rana (North),
+   Anjali Desai (West).
+   Top 5 agents by completed revenue are Rohan Verma, Pooja Trivedi, Vivek Joshi,
+   Meera Gupta and Vikram Rana (all from North and West).
+
+d) Which category needs promotion or improvement?
+   - Electronics (45.8% of sales) and Furniture (28.4%) together give about 74% of all sales
+     and have the highest average order values (1,218 and 1,354). These are the high-value
+     opportunities.
+   - Groceries (2.7% of sales) and Sports (4.5%) contribute very little. Groceries also has the
+     worst loss rate (24.7% of orders cancelled or returned).
+   - Electronics sells well in West (60,209) but poorly in South (9,817) and East (15,749).
+     This gap is the biggest growth opportunity.
+
+e) Is customer dissatisfaction concentrated in a region?
+   Yes, mainly in EAST and SOUTH. East has the highest return rate (9.4%) and South has the
+   highest cancellation rate (21.7%). Returns are also spread out: no customer returned
+   3 or more times (31 customers returned once or twice), so this is a region/agent
+   process problem, not a few repeat customers.
+
+f) Monthly trend
+   Sales are seasonal. Lowest months are Feb (11,217) and Jun (13,570). Peak is Dec (37,309),
+   followed by May (31,836) and Nov (28,761).
+
+3. SUGGESTED ACTIONS
+1. South: review the order-confirmation and delivery process, and call customers before
+   dispatch to reduce cancellations. Set a target to bring the cancel rate below 10%.
+2. Agent coaching: pair Suresh Iyer, Karthik Reddy, Neha Roy and Rahul Das with top
+   performers (Rohan Verma, Vikram Rana, Anjali Desai) and track cancellation rate monthly.
+3. East: check the quality and packaging of returned items and fix product description issues.
+4. Bluetooth Speaker: inspect quality and listing details, since it has the most returns.
+5. Push Electronics and Furniture in South and East with bundle offers and financing, using
+   West's strategy as the model.
+6. Plan stock and staff for Nov-Dec peak, and run promotions in Feb and Jun to lift low months.
+7. Groceries: bundle or discount to improve volume, and fix the high cancellation rate.

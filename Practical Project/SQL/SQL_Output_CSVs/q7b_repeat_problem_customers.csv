@@ -1,0 +1,5 @@
+CustomerID,region,return_count,cancel_count,lost_value
+C00067,South,2,1,4147.70
+C00185,East,2,0,415.62
+C00163,East,2,0,266.17
+C00011,East,1,2,865.02

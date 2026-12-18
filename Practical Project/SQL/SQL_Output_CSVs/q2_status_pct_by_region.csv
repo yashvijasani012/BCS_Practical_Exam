@@ -1,0 +1,5 @@
+Region,total_orders,completed_orders,cancelled_orders,returned_orders,cancelled_pct,returned_pct,failed_total_pct
+South,69,49,15,5,21.74,7.25,28.99
+East,117,87,19,11,16.24,9.40,25.64
+West,158,137,12,9,7.59,5.70,13.29
+North,156,139,8,9,5.13,5.77,10.90

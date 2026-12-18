@@ -1,0 +1,501 @@
+OrderID,Date,CustomerID,Region,ProductName,Category,Quantity,UnitPrice,TotalAmount,OrderStatus,SalesAgent
+ORD0000001,01-01-2025,C00019,South,Women's Dress,Apparel,6,64.47,386.82,Cancelled,Suresh Iyer
+ORD0000002,02-01-2025,C00140,West,Laptop,Electronics,1,833.66,833.66,Completed,Pooja Trivedi
+ORD0000003,06-01-2025,C00057,North,Olive Oil 2L,Groceries,11,18.08,198.88,Completed,Rohan Verma
+ORD0000004,07-01-2025,C00103,West,Bookshelf,Furniture,5,120.36,601.8,Returned,Anjali Desai
+ORD0000005,07-01-2025,C00007,East,Bed Frame,Furniture,4,435.91,1743.64,Completed,Neha Roy
+ORD0000006,08-01-2025,C00198,North,Coffee Beans 1kg,Groceries,5,19.74,98.7,Completed,Arjun Singh
+ORD0000007,08-01-2025,C00006,North,Microwave Oven,Home Appliances,4,139.01,556.04,Completed,Rohan Verma
+ORD0000008,10-01-2025,C00068,West,Microwave Oven,Home Appliances,1,142.76,142.76,Completed,Vivek Joshi
+ORD0000009,10-01-2025,C00128,West,Wireless Earbuds,Electronics,5,61.33,306.65,Completed,Anjali Desai
+ORD0000010,12-01-2025,C00185,East,Bluetooth Speaker,Electronics,4,69.08,276.32,Returned,Priya Sen
+ORD0000011,12-01-2025,C00104,East,Football,Sports,2,18.21,36.42,Completed,Rahul Das
+ORD0000012,13-01-2025,C00123,East,Bookshelf,Furniture,4,109.93,439.72,Completed,Rahul Das
+ORD0000013,15-01-2025,C00007,East,Study Desk,Furniture,3,202.54,607.62,Completed,Neha Roy
+ORD0000014,16-01-2025,C00063,East,Mixer Grinder,Home Appliances,3,64.61,193.83,Completed,Priya Sen
+ORD0000015,16-01-2025,C00097,North,Denim Jeans,Apparel,5,48.7,243.5,Completed,Arjun Singh
+ORD0000016,16-01-2025,C00013,West,Yoga Mat,Sports,2,26.31,52.62,Completed,Anjali Desai
+ORD0000017,17-01-2025,C00096,West,Coffee Beans 1kg,Groceries,11,18.39,202.29,Completed,Karan Mehta
+ORD0000018,18-01-2025,C00151,North,Air Fryer,Home Appliances,1,102.6,102.6,Completed,Rohan Verma
+ORD0000019,19-01-2025,C00101,North,Organic Rice 10kg,Groceries,3,22.05,66.15,Returned,Simran Kaur
+ORD0000020,20-01-2025,C00078,North,Microwave Oven,Home Appliances,4,135.65,542.6,Completed,Meera Gupta
+ORD0000021,21-01-2025,C00005,East,Smartphone,Electronics,2,432.76,865.52,Completed,Amit Shah
+ORD0000022,22-01-2025,C00182,East,Tea Assortment,Groceries,11,10.94,120.34,Completed,Neha Roy
+ORD0000023,22-01-2025,C00092,South,Bluetooth Speaker,Electronics,1,65,65,Completed,Lakshmi Nair
+ORD0000024,23-01-2025,C00044,North,Smart Watch,Electronics,3,163.53,490.59,Completed,Rohan Verma
+ORD0000025,24-01-2025,C00020,South,Snack Box,Groceries,7,12.15,85.05,Completed,Suresh Iyer
+ORD0000026,25-01-2025,C00146,North,Dumbbell Set,Sports,1,75.48,75.48,Completed,Simran Kaur
+ORD0000027,25-01-2025,C00071,East,Olive Oil 2L,Groceries,10,17.36,173.6,Completed,Neha Roy
+ORD0000028,25-01-2025,C00142,West,Football,Sports,4,18.72,74.88,Completed,Anjali Desai
+ORD0000029,28-01-2025,C00027,North,Men's Jacket,Apparel,4,87.12,348.48,Completed,Simran Kaur
+ORD0000030,29-01-2025,C00112,North,Laptop,Electronics,5,879.63,4398.15,Completed,Arjun Singh
+ORD0000031,29-01-2025,C00094,East,Women's Dress,Apparel,5,58.6,293,Completed,Rahul Das
+ORD0000032,30-01-2025,C00166,East,Wireless Earbuds,Electronics,2,54.37,108.74,Completed,Rahul Das
+ORD0000033,31-01-2025,C00095,West,Smartphone,Electronics,6,424.46,2546.76,Completed,Hardik Shah
+ORD0000034,31-01-2025,C00031,West,Men's Jacket,Apparel,4,82.76,331.04,Completed,Karan Mehta
+ORD0000035,02-02-2025,C00056,West,Cycling Helmet,Sports,7,41.85,292.95,Completed,Hardik Shah
+ORD0000036,02-02-2025,C00146,South,Women's Dress,Apparel,6,54.61,327.66,Completed,Lakshmi Nair
+ORD0000037,03-02-2025,C00168,West,Cycling Helmet,Sports,5,48.21,241.05,Completed,Vivek Joshi
+ORD0000038,04-02-2025,C00127,West,Laptop,Electronics,5,805.42,4027.1,Completed,Vivek Joshi
+ORD0000039,04-02-2025,C00011,North,Cricket Bat,Sports,7,59.04,413.28,Completed,Rohan Verma
+ORD0000040,05-02-2025,C00141,North,Cricket Bat,Sports,5,56.57,282.85,Completed,Meera Gupta
+ORD0000041,05-02-2025,C00012,South,Olive Oil 2L,Groceries,7,17.85,124.95,Cancelled,Karthik Reddy
+ORD0000042,05-02-2025,C00136,East,Cricket Bat,Sports,3,60.06,180.18,Completed,Priya Sen
+ORD0000043,05-02-2025,C00019,North,Office Chair,Furniture,2,141.36,282.72,Completed,Simran Kaur
+ORD0000044,06-02-2025,C00016,North,Mixer Grinder,Home Appliances,5,68.4,342,Returned,Arjun Singh
+ORD0000045,06-02-2025,C00005,East,Tablet,Electronics,2,334.98,669.96,Completed,Priya Sen
+ORD0000046,07-02-2025,C00124,West,Tablet,Electronics,7,334.15,2339.05,Completed,Vivek Joshi
+ORD0000047,07-02-2025,C00108,North,T-Shirt Pack,Apparel,5,24.52,122.6,Completed,Vikram Rana
+ORD0000048,08-02-2025,C00146,North,Study Desk,Furniture,2,196.14,392.28,Returned,Vikram Rana
+ORD0000049,08-02-2025,C00014,South,Football,Sports,2,21.02,42.04,Completed,Lakshmi Nair
+ORD0000050,09-02-2025,C00103,North,Men's Jacket,Apparel,5,85.89,429.45,Completed,Vikram Rana
+ORD0000051,14-02-2025,C00034,South,Tea Assortment,Groceries,3,9.4,28.2,Completed,Karthik Reddy
+ORD0000052,14-02-2025,C00106,East,Tablet,Electronics,7,305.48,2138.36,Cancelled,Neha Roy
+ORD0000053,17-02-2025,C00015,North,Tea Assortment,Groceries,3,9.61,28.83,Completed,Vikram Rana
+ORD0000054,18-02-2025,C00009,North,T-Shirt Pack,Apparel,6,23.23,139.38,Completed,Meera Gupta
+ORD0000055,21-02-2025,C00162,North,Yoga Mat,Sports,4,23.75,95,Completed,Vikram Rana
+ORD0000056,25-02-2025,C00138,West,Mixer Grinder,Home Appliances,7,68.96,482.72,Completed,Pooja Trivedi
+ORD0000057,25-02-2025,C00091,East,Vacuum Cleaner,Home Appliances,1,189.51,189.51,Completed,Priya Sen
+ORD0000058,26-02-2025,C00158,West,Men's Jacket,Apparel,3,78.72,236.16,Completed,Pooja Trivedi
+ORD0000059,26-02-2025,C00053,North,Denim Jeans,Apparel,6,51.79,310.74,Completed,Arjun Singh
+ORD0000060,28-02-2025,C00112,West,Wireless Earbuds,Electronics,1,55.49,55.49,Completed,Karan Mehta
+ORD0000061,02-03-2025,C00193,East,Bed Frame,Furniture,5,366.3,1831.5,Completed,Amit Shah
+ORD0000062,02-03-2025,C00082,West,Coffee Beans 1kg,Groceries,9,20.53,184.77,Completed,Riya Patel
+ORD0000063,02-03-2025,C00107,North,Cricket Bat,Sports,1,56.32,56.32,Completed,Simran Kaur
+ORD0000064,03-03-2025,C00190,North,Study Desk,Furniture,4,207.83,831.32,Completed,Arjun Singh
+ORD0000065,04-03-2025,C00164,West,Smart Watch,Electronics,4,187.69,750.76,Completed,Pooja Trivedi
+ORD0000066,04-03-2025,C00153,South,Olive Oil 2L,Groceries,3,18.33,54.99,Cancelled,Lakshmi Nair
+ORD0000067,04-03-2025,C00018,North,Smartphone,Electronics,7,458.68,3210.76,Cancelled,Vikram Rana
+ORD0000068,04-03-2025,C00161,North,Office Chair,Furniture,1,135.48,135.48,Completed,Simran Kaur
+ORD0000069,05-03-2025,C00069,East,Study Desk,Furniture,2,225.29,450.58,Completed,Neha Roy
+ORD0000070,08-03-2025,C00159,North,Bed Frame,Furniture,6,434.97,2609.82,Completed,Vikram Rana
+ORD0000071,09-03-2025,C00163,East,Yoga Mat,Sports,1,25.51,25.51,Returned,Rahul Das
+ORD0000072,09-03-2025,C00174,East,Cycling Helmet,Sports,7,45.79,320.53,Completed,Priya Sen
+ORD0000073,09-03-2025,C00057,East,Vacuum Cleaner,Home Appliances,3,173.07,519.21,Completed,Priya Sen
+ORD0000074,11-03-2025,C00088,West,Air Fryer,Home Appliances,7,87.36,611.52,Returned,Anjali Desai
+ORD0000075,11-03-2025,C00081,West,Wireless Earbuds,Electronics,1,57.9,57.9,Cancelled,Anjali Desai
+ORD0000076,11-03-2025,C00040,West,Bluetooth Speaker,Electronics,4,71.31,285.24,Completed,Anjali Desai
+ORD0000077,12-03-2025,C00035,West,Smart Watch,Electronics,6,163.42,980.52,Completed,Anjali Desai
+ORD0000078,13-03-2025,C00006,North,Smartphone,Electronics,6,452.92,2717.52,Completed,Rohan Verma
+ORD0000079,14-03-2025,C00072,North,Sofa Set,Furniture,5,639.77,3198.85,Completed,Meera Gupta
+ORD0000080,14-03-2025,C00095,East,Smart Watch,Electronics,3,177.45,532.35,Cancelled,Priya Sen
+ORD0000081,15-03-2025,C00011,East,Cricket Bat,Sports,6,62.98,377.88,Returned,Amit Shah
+ORD0000082,17-03-2025,C00020,South,Wireless Earbuds,Electronics,2,65.61,131.22,Returned,Karthik Reddy
+ORD0000083,18-03-2025,C00200,East,Mixer Grinder,Home Appliances,2,68.88,137.76,Completed,Neha Roy
+ORD0000084,20-03-2025,C00108,North,Organic Rice 10kg,Groceries,10,23.35,233.5,Cancelled,Meera Gupta
+ORD0000085,20-03-2025,C00004,North,Women's Dress,Apparel,7,59.83,418.81,Completed,Arjun Singh
+ORD0000086,20-03-2025,C00162,East,Bed Frame,Furniture,1,398.51,398.51,Completed,Neha Roy
+ORD0000087,21-03-2025,C00138,West,Bluetooth Speaker,Electronics,1,69.98,69.98,Completed,Anjali Desai
+ORD0000088,23-03-2025,C00049,West,Tablet,Electronics,7,293.8,2056.6,Completed,Pooja Trivedi
+ORD0000089,23-03-2025,C00011,East,Bluetooth Speaker,Electronics,6,70.37,422.22,Cancelled,Rahul Das
+ORD0000090,23-03-2025,C00164,West,Wireless Earbuds,Electronics,5,54.64,273.2,Completed,Vivek Joshi
+ORD0000091,24-03-2025,C00035,North,Dumbbell Set,Sports,4,69.91,279.64,Completed,Simran Kaur
+ORD0000092,25-03-2025,C00005,North,Denim Jeans,Apparel,4,45.61,182.44,Completed,Rohan Verma
+ORD0000093,26-03-2025,C00091,South,Olive Oil 2L,Groceries,11,16.29,179.19,Completed,Suresh Iyer
+ORD0000094,26-03-2025,C00098,East,Wireless Earbuds,Electronics,6,56.43,338.58,Cancelled,Neha Roy
+ORD0000095,27-03-2025,C00114,South,T-Shirt Pack,Apparel,7,25.28,176.96,Completed,Suresh Iyer
+ORD0000096,27-03-2025,C00009,North,Running Shoes,Apparel,3,91.14,273.42,Completed,Vikram Rana
+ORD0000097,29-03-2025,C00030,East,Wireless Earbuds,Electronics,6,60.24,361.44,Completed,Amit Shah
+ORD0000098,30-03-2025,C00177,West,Smart Watch,Electronics,1,174.3,174.3,Completed,Riya Patel
+ORD0000099,31-03-2025,C00160,West,Microwave Oven,Home Appliances,2,145.36,290.72,Completed,Karan Mehta
+ORD0000100,01-04-2025,C00153,West,Wireless Earbuds,Electronics,7,63.59,445.13,Completed,Vivek Joshi
+ORD0000101,01-04-2025,C00042,South,Smart Watch,Electronics,5,173.77,868.85,Cancelled,Lakshmi Nair
+ORD0000102,01-04-2025,C00038,North,Smart Watch,Electronics,6,163.81,982.86,Completed,Rohan Verma
+ORD0000103,02-04-2025,C00050,East,Men's Jacket,Apparel,6,89.36,536.16,Completed,Priya Sen
+ORD0000104,03-04-2025,C00178,East,Bluetooth Speaker,Electronics,3,75.6,226.8,Returned,Rahul Das
+ORD0000105,04-04-2025,C00021,North,Wireless Earbuds,Electronics,6,54.41,326.46,Completed,Rohan Verma
+ORD0000106,04-04-2025,C00067,South,Tablet,Electronics,7,345.2,2416.4,Cancelled,Suresh Iyer
+ORD0000107,04-04-2025,C00069,North,Bed Frame,Furniture,2,383.75,767.5,Completed,Meera Gupta
+ORD0000108,04-04-2025,C00093,East,Bookshelf,Furniture,2,109.18,218.36,Completed,Amit Shah
+ORD0000109,05-04-2025,C00041,East,Air Fryer,Home Appliances,6,94.02,564.12,Completed,Neha Roy
+ORD0000110,06-04-2025,C00062,West,Vacuum Cleaner,Home Appliances,2,189.86,379.72,Cancelled,Riya Patel
+ORD0000111,07-04-2025,C00114,North,Tablet,Electronics,2,295.93,591.86,Completed,Vikram Rana
+ORD0000112,08-04-2025,C00057,West,Tea Assortment,Groceries,5,10.87,54.35,Completed,Vivek Joshi
+ORD0000113,08-04-2025,C00134,East,Men's Jacket,Apparel,3,93.03,279.09,Completed,Neha Roy
+ORD0000114,08-04-2025,C00111,North,Dumbbell Set,Sports,7,79.43,556.01,Completed,Rohan Verma
+ORD0000115,08-04-2025,C00101,South,Olive Oil 2L,Groceries,6,18.98,113.88,Completed,Karthik Reddy
+ORD0000116,08-04-2025,C00176,North,Microwave Oven,Home Appliances,5,139.9,699.5,Completed,Meera Gupta
+ORD0000117,10-04-2025,C00063,North,Bed Frame,Furniture,6,434.33,2605.98,Completed,Meera Gupta
+ORD0000118,10-04-2025,C00037,North,Vacuum Cleaner,Home Appliances,7,167.86,1175.02,Completed,Vikram Rana
+ORD0000119,10-04-2025,C00182,West,Smartphone,Electronics,3,468.34,1405.02,Returned,Pooja Trivedi
+ORD0000120,11-04-2025,C00043,North,Cricket Bat,Sports,4,65.31,261.24,Completed,Meera Gupta
+ORD0000121,13-04-2025,C00007,East,Denim Jeans,Apparel,7,48.38,338.66,Completed,Priya Sen
+ORD0000122,14-04-2025,C00190,West,Bluetooth Speaker,Electronics,4,64.25,257,Completed,Karan Mehta
+ORD0000123,15-04-2025,C00087,North,Tea Assortment,Groceries,8,10.77,86.16,Returned,Vikram Rana
+ORD0000124,16-04-2025,C00030,North,Women's Dress,Apparel,3,64.55,193.65,Completed,Arjun Singh
+ORD0000125,16-04-2025,C00085,East,Bed Frame,Furniture,4,426.33,1705.32,Completed,Amit Shah
+ORD0000126,17-04-2025,C00054,West,Air Fryer,Home Appliances,4,103.3,413.2,Completed,Riya Patel
+ORD0000127,18-04-2025,C00183,North,Snack Box,Groceries,7,13.18,92.26,Completed,Meera Gupta
+ORD0000128,18-04-2025,C00135,West,Smart Watch,Electronics,1,189.72,189.72,Completed,Pooja Trivedi
+ORD0000129,19-04-2025,C00160,South,Bluetooth Speaker,Electronics,3,63.94,191.82,Returned,Suresh Iyer
+ORD0000130,19-04-2025,C00152,East,Water Purifier,Home Appliances,2,209.52,419.04,Completed,Rahul Das
+ORD0000131,19-04-2025,C00007,North,Yoga Mat,Sports,6,22.96,137.76,Completed,Vikram Rana
+ORD0000132,20-04-2025,C00141,West,Tea Assortment,Groceries,3,9.29,27.87,Completed,Pooja Trivedi
+ORD0000133,21-04-2025,C00029,East,Cycling Helmet,Sports,4,41.73,166.92,Completed,Rahul Das
+ORD0000134,21-04-2025,C00041,North,Olive Oil 2L,Groceries,13,16.46,213.98,Completed,Simran Kaur
+ORD0000135,22-04-2025,C00090,West,Yoga Mat,Sports,7,23.43,164.01,Completed,Hardik Shah
+ORD0000136,22-04-2025,C00036,North,Sofa Set,Furniture,3,639.41,1918.23,Completed,Rohan Verma
+ORD0000137,24-04-2025,C00011,East,Football,Sports,3,21.64,64.92,Cancelled,Rahul Das
+ORD0000138,25-04-2025,C00147,South,Denim Jeans,Apparel,4,54.57,218.28,Completed,Suresh Iyer
+ORD0000139,25-04-2025,C00102,West,Water Purifier,Home Appliances,2,218.35,436.7,Completed,Karan Mehta
+ORD0000140,28-04-2025,C00187,South,Coffee Beans 1kg,Groceries,8,18.84,150.72,Completed,Karthik Reddy
+ORD0000141,29-04-2025,C00128,East,Office Chair,Furniture,4,146.43,585.72,Cancelled,Priya Sen
+ORD0000142,29-04-2025,C00171,North,Football,Sports,2,20.37,40.74,Completed,Vikram Rana
+ORD0000143,30-04-2025,C00082,North,Bed Frame,Furniture,5,362.62,1813.1,Completed,Simran Kaur
+ORD0000144,30-04-2025,C00177,West,Snack Box,Groceries,6,12.95,77.7,Completed,Anjali Desai
+ORD0000145,30-04-2025,C00063,West,Cycling Helmet,Sports,4,42.81,171.24,Cancelled,Pooja Trivedi
+ORD0000146,30-04-2025,C00077,West,Air Fryer,Home Appliances,7,100.58,704.06,Completed,Hardik Shah
+ORD0000147,30-04-2025,C00017,West,Laptop,Electronics,7,856.58,5996.06,Completed,Pooja Trivedi
+ORD0000148,01-05-2025,C00060,West,Smart Watch,Electronics,4,189.51,758.04,Completed,Vivek Joshi
+ORD0000149,02-05-2025,C00184,East,Football,Sports,2,18.28,36.56,Completed,Amit Shah
+ORD0000150,03-05-2025,C00099,South,Sofa Set,Furniture,4,588.09,2352.36,Completed,Lakshmi Nair
+ORD0000151,04-05-2025,C00028,East,Laptop,Electronics,3,839.54,2518.62,Completed,Rahul Das
+ORD0000152,05-05-2025,C00177,South,Smart Watch,Electronics,2,177.42,354.84,Completed,Karthik Reddy
+ORD0000153,06-05-2025,C00140,North,Vacuum Cleaner,Home Appliances,4,173.66,694.64,Completed,Simran Kaur
+ORD0000154,06-05-2025,C00161,East,Yoga Mat,Sports,1,24.83,24.83,Completed,Amit Shah
+ORD0000155,07-05-2025,C00132,South,Microwave Oven,Home Appliances,5,152.56,762.8,Completed,Lakshmi Nair
+ORD0000156,08-05-2025,C00096,North,Bookshelf,Furniture,6,123.75,742.5,Cancelled,Meera Gupta
+ORD0000157,08-05-2025,C00118,South,Running Shoes,Apparel,6,90.05,540.3,Completed,Suresh Iyer
+ORD0000158,09-05-2025,C00122,North,Coffee Beans 1kg,Groceries,8,18.27,146.16,Completed,Meera Gupta
+ORD0000159,11-05-2025,C00025,West,Organic Rice 10kg,Groceries,4,23.16,92.64,Completed,Hardik Shah
+ORD0000160,11-05-2025,C00067,South,Running Shoes,Apparel,3,82.93,248.79,Returned,Suresh Iyer
+ORD0000161,12-05-2025,C00144,North,Mixer Grinder,Home Appliances,3,70.06,210.18,Completed,Simran Kaur
+ORD0000162,12-05-2025,C00037,North,Laptop,Electronics,2,764.72,1529.44,Completed,Meera Gupta
+ORD0000163,13-05-2025,C00150,East,Cricket Bat,Sports,5,63.24,316.2,Completed,Amit Shah
+ORD0000164,13-05-2025,C00035,South,Women's Dress,Apparel,3,58.66,175.98,Completed,Lakshmi Nair
+ORD0000165,13-05-2025,C00053,North,Smart Watch,Electronics,6,171.27,1027.62,Cancelled,Rohan Verma
+ORD0000166,14-05-2025,C00143,East,Men's Jacket,Apparel,3,84.52,253.56,Completed,Rahul Das
+ORD0000167,15-05-2025,C00085,South,Laptop,Electronics,4,859.68,3438.72,Completed,Suresh Iyer
+ORD0000168,15-05-2025,C00102,North,Bookshelf,Furniture,5,116.83,584.15,Returned,Simran Kaur
+ORD0000169,16-05-2025,C00115,East,Air Fryer,Home Appliances,6,96.95,581.7,Returned,Neha Roy
+ORD0000170,17-05-2025,C00020,East,Yoga Mat,Sports,3,23.04,69.12,Completed,Amit Shah
+ORD0000171,18-05-2025,C00036,North,Study Desk,Furniture,1,205.38,205.38,Completed,Simran Kaur
+ORD0000172,18-05-2025,C00095,West,Laptop,Electronics,5,786.15,3930.75,Completed,Vivek Joshi
+ORD0000173,18-05-2025,C00178,West,Tea Assortment,Groceries,13,10.85,141.05,Completed,Anjali Desai
+ORD0000174,19-05-2025,C00105,North,Women's Dress,Apparel,6,62.5,375,Completed,Simran Kaur
+ORD0000175,19-05-2025,C00177,North,Bluetooth Speaker,Electronics,1,72.59,72.59,Completed,Rohan Verma
+ORD0000176,20-05-2025,C00194,West,Study Desk,Furniture,5,224.81,1124.05,Completed,Karan Mehta
+ORD0000177,20-05-2025,C00079,West,Office Chair,Furniture,1,140.93,140.93,Completed,Vivek Joshi
+ORD0000178,20-05-2025,C00052,West,Cricket Bat,Sports,7,65.84,460.88,Completed,Anjali Desai
+ORD0000179,20-05-2025,C00131,North,Tablet,Electronics,6,300.68,1804.08,Completed,Arjun Singh
+ORD0000180,21-05-2025,C00165,West,Bluetooth Speaker,Electronics,2,76.73,153.46,Completed,Karan Mehta
+ORD0000181,21-05-2025,C00193,West,Bluetooth Speaker,Electronics,4,73.05,292.2,Cancelled,Karan Mehta
+ORD0000182,24-05-2025,C00088,North,Smart Watch,Electronics,5,180.28,901.4,Completed,Meera Gupta
+ORD0000183,25-05-2025,C00186,East,Yoga Mat,Sports,1,26.6,26.6,Completed,Amit Shah
+ORD0000184,26-05-2025,C00104,South,Tablet,Electronics,1,316.96,316.96,Completed,Suresh Iyer
+ORD0000185,26-05-2025,C00007,South,Snack Box,Groceries,10,12.05,120.5,Completed,Lakshmi Nair
+ORD0000186,26-05-2025,C00024,South,Laptop,Electronics,6,861.81,5170.86,Completed,Suresh Iyer
+ORD0000187,26-05-2025,C00080,West,Sofa Set,Furniture,1,661.38,661.38,Completed,Vivek Joshi
+ORD0000188,27-05-2025,C00132,North,Vacuum Cleaner,Home Appliances,5,167.46,837.3,Completed,Rohan Verma
+ORD0000189,27-05-2025,C00143,North,Dumbbell Set,Sports,6,78.98,473.88,Completed,Meera Gupta
+ORD0000190,27-05-2025,C00063,East,Bluetooth Speaker,Electronics,6,66.1,396.6,Completed,Neha Roy
+ORD0000191,28-05-2025,C00118,West,Yoga Mat,Sports,6,26.59,159.54,Completed,Anjali Desai
+ORD0000192,28-05-2025,C00047,East,Air Fryer,Home Appliances,6,89.3,535.8,Cancelled,Neha Roy
+ORD0000193,29-05-2025,C00031,North,Snack Box,Groceries,8,11.03,88.24,Completed,Vikram Rana
+ORD0000194,01-06-2025,C00103,West,Cricket Bat,Sports,7,62.2,435.4,Completed,Riya Patel
+ORD0000195,02-06-2025,C00088,West,Olive Oil 2L,Groceries,10,17.7,177,Completed,Anjali Desai
+ORD0000196,04-06-2025,C00200,North,Tea Assortment,Groceries,13,9.53,123.89,Completed,Simran Kaur
+ORD0000197,04-06-2025,C00083,West,Smartphone,Electronics,3,426.12,1278.36,Cancelled,Karan Mehta
+ORD0000198,06-06-2025,C00137,East,Running Shoes,Apparel,6,89.32,535.92,Completed,Priya Sen
+ORD0000199,07-06-2025,C00068,East,Women's Dress,Apparel,4,63.67,254.68,Completed,Priya Sen
+ORD0000200,07-06-2025,C00113,East,Cycling Helmet,Sports,4,47.84,191.36,Completed,Amit Shah
+ORD0000201,10-06-2025,C00103,North,Tablet,Electronics,4,308.98,1235.92,Cancelled,Simran Kaur
+ORD0000202,10-06-2025,C00104,North,Study Desk,Furniture,3,228.04,684.12,Completed,Arjun Singh
+ORD0000203,12-06-2025,C00110,North,Vacuum Cleaner,Home Appliances,5,181.11,905.55,Completed,Vikram Rana
+ORD0000204,12-06-2025,C00003,West,Yoga Mat,Sports,6,25.19,151.14,Cancelled,Pooja Trivedi
+ORD0000205,13-06-2025,C00015,North,T-Shirt Pack,Apparel,4,27.47,109.88,Completed,Vikram Rana
+ORD0000206,14-06-2025,C00024,West,Dumbbell Set,Sports,2,72.83,145.66,Completed,Anjali Desai
+ORD0000207,14-06-2025,C00200,West,Study Desk,Furniture,3,201.07,603.21,Returned,Hardik Shah
+ORD0000208,14-06-2025,C00145,West,Dumbbell Set,Sports,3,75.72,227.16,Completed,Riya Patel
+ORD0000209,16-06-2025,C00150,West,Smartphone,Electronics,2,448.84,897.68,Completed,Pooja Trivedi
+ORD0000210,16-06-2025,C00144,North,Football,Sports,3,20.11,60.33,Completed,Arjun Singh
+ORD0000211,18-06-2025,C00037,North,Microwave Oven,Home Appliances,7,155.4,1087.8,Completed,Arjun Singh
+ORD0000212,18-06-2025,C00023,North,Coffee Beans 1kg,Groceries,9,18.76,168.84,Returned,Simran Kaur
+ORD0000213,22-06-2025,C00022,North,Mixer Grinder,Home Appliances,3,65.1,195.3,Completed,Meera Gupta
+ORD0000214,23-06-2025,C00155,West,Denim Jeans,Apparel,5,53.27,266.35,Cancelled,Karan Mehta
+ORD0000215,24-06-2025,C00055,South,Sofa Set,Furniture,6,705.71,4234.26,Cancelled,Karthik Reddy
+ORD0000216,24-06-2025,C00038,East,Vacuum Cleaner,Home Appliances,1,171.93,171.93,Cancelled,Rahul Das
+ORD0000217,24-06-2025,C00033,East,Laptop,Electronics,2,720.78,1441.56,Completed,Rahul Das
+ORD0000218,25-06-2025,C00125,East,Microwave Oven,Home Appliances,3,143.11,429.33,Completed,Amit Shah
+ORD0000219,25-06-2025,C00150,East,Tablet,Electronics,5,332.41,1662.05,Completed,Priya Sen
+ORD0000220,27-06-2025,C00155,West,Women's Dress,Apparel,4,63.79,255.16,Completed,Karan Mehta
+ORD0000221,27-06-2025,C00048,South,Sofa Set,Furniture,2,592.32,1184.64,Cancelled,Suresh Iyer
+ORD0000222,27-06-2025,C00192,East,Cycling Helmet,Sports,5,44.12,220.6,Cancelled,Amit Shah
+ORD0000223,28-06-2025,C00193,East,Smartphone,Electronics,4,480.43,1921.72,Completed,Amit Shah
+ORD0000224,28-06-2025,C00128,North,Women's Dress,Apparel,7,61.89,433.23,Completed,Simran Kaur
+ORD0000225,29-06-2025,C00154,South,Denim Jeans,Apparel,2,51.63,103.26,Completed,Karthik Reddy
+ORD0000226,29-06-2025,C00051,East,Office Chair,Furniture,4,130.89,523.56,Completed,Rahul Das
+ORD0000227,30-06-2025,C00104,North,Women's Dress,Apparel,4,56.28,225.12,Completed,Rohan Verma
+ORD0000228,30-06-2025,C00061,North,Olive Oil 2L,Groceries,13,17.47,227.11,Completed,Simran Kaur
+ORD0000229,30-06-2025,C00044,South,Coffee Beans 1kg,Groceries,8,21.73,173.84,Completed,Karthik Reddy
+ORD0000230,30-06-2025,C00121,North,Football,Sports,7,20.37,142.59,Completed,Arjun Singh
+ORD0000231,02-07-2025,C00168,West,Cycling Helmet,Sports,7,45.01,315.07,Completed,Hardik Shah
+ORD0000232,03-07-2025,C00024,West,Cycling Helmet,Sports,5,42.65,213.25,Completed,Anjali Desai
+ORD0000233,03-07-2025,C00105,South,Organic Rice 10kg,Groceries,4,20.49,81.96,Cancelled,Suresh Iyer
+ORD0000234,03-07-2025,C00140,West,Smartphone,Electronics,2,467.08,934.16,Completed,Anjali Desai
+ORD0000235,04-07-2025,C00102,West,Office Chair,Furniture,4,141.04,564.16,Completed,Anjali Desai
+ORD0000236,04-07-2025,C00015,South,Vacuum Cleaner,Home Appliances,6,170.45,1022.7,Completed,Lakshmi Nair
+ORD0000237,06-07-2025,C00134,West,Air Fryer,Home Appliances,4,101.75,407,Completed,Hardik Shah
+ORD0000238,08-07-2025,C00088,West,Men's Jacket,Apparel,2,81.25,162.5,Completed,Hardik Shah
+ORD0000239,08-07-2025,C00001,North,Water Purifier,Home Appliances,6,214.67,1288.02,Completed,Rohan Verma
+ORD0000240,08-07-2025,C00173,West,Office Chair,Furniture,1,132.35,132.35,Completed,Karan Mehta
+ORD0000241,09-07-2025,C00164,South,Coffee Beans 1kg,Groceries,11,18.85,207.35,Completed,Karthik Reddy
+ORD0000242,13-07-2025,C00160,West,Microwave Oven,Home Appliances,7,163.99,1147.93,Cancelled,Riya Patel
+ORD0000243,13-07-2025,C00039,North,Bluetooth Speaker,Electronics,7,63.12,441.84,Completed,Simran Kaur
+ORD0000244,14-07-2025,C00021,South,Air Fryer,Home Appliances,7,95.41,667.87,Completed,Lakshmi Nair
+ORD0000245,14-07-2025,C00192,West,Microwave Oven,Home Appliances,5,159.08,795.4,Completed,Riya Patel
+ORD0000246,15-07-2025,C00026,West,Bookshelf,Furniture,6,111.33,667.98,Completed,Karan Mehta
+ORD0000247,15-07-2025,C00199,North,Men's Jacket,Apparel,2,90.62,181.24,Completed,Vikram Rana
+ORD0000248,16-07-2025,C00170,West,Cricket Bat,Sports,3,54.51,163.53,Completed,Karan Mehta
+ORD0000249,17-07-2025,C00037,South,Coffee Beans 1kg,Groceries,12,19.38,232.56,Returned,Suresh Iyer
+ORD0000250,17-07-2025,C00200,West,Laptop,Electronics,4,770.35,3081.4,Completed,Vivek Joshi
+ORD0000251,17-07-2025,C00037,South,Organic Rice 10kg,Groceries,8,24.09,192.72,Cancelled,Suresh Iyer
+ORD0000252,18-07-2025,C00037,North,Smartphone,Electronics,5,457.24,2286.2,Completed,Rohan Verma
+ORD0000253,19-07-2025,C00107,West,Denim Jeans,Apparel,3,49.45,148.35,Completed,Riya Patel
+ORD0000254,19-07-2025,C00118,West,Smart Watch,Electronics,4,191.85,767.4,Completed,Hardik Shah
+ORD0000255,20-07-2025,C00074,West,Smart Watch,Electronics,3,196.96,590.88,Completed,Anjali Desai
+ORD0000256,21-07-2025,C00080,North,Coffee Beans 1kg,Groceries,4,19.4,77.6,Completed,Meera Gupta
+ORD0000257,22-07-2025,C00143,West,Vacuum Cleaner,Home Appliances,5,167.12,835.6,Completed,Anjali Desai
+ORD0000258,24-07-2025,C00088,South,Denim Jeans,Apparel,6,45.36,272.16,Completed,Suresh Iyer
+ORD0000259,24-07-2025,C00004,East,Wireless Earbuds,Electronics,4,58.48,233.92,Completed,Amit Shah
+ORD0000260,25-07-2025,C00112,West,Laptop,Electronics,1,870.46,870.46,Completed,Hardik Shah
+ORD0000261,26-07-2025,C00135,West,Sofa Set,Furniture,6,712.15,4272.9,Completed,Pooja Trivedi
+ORD0000262,26-07-2025,C00094,South,Women's Dress,Apparel,2,62.37,124.74,Cancelled,Suresh Iyer
+ORD0000263,26-07-2025,C00142,East,Smartphone,Electronics,4,444.34,1777.36,Cancelled,Priya Sen
+ORD0000264,26-07-2025,C00196,East,Men's Jacket,Apparel,6,90.57,543.42,Completed,Amit Shah
+ORD0000265,28-07-2025,C00132,South,Olive Oil 2L,Groceries,8,19.1,152.8,Completed,Lakshmi Nair
+ORD0000266,29-07-2025,C00052,South,Wireless Earbuds,Electronics,3,57.19,171.57,Completed,Lakshmi Nair
+ORD0000267,30-07-2025,C00027,West,Smart Watch,Electronics,5,164.39,821.95,Completed,Vivek Joshi
+ORD0000268,31-07-2025,C00101,North,Olive Oil 2L,Groceries,2,17.12,34.24,Completed,Rohan Verma
+ORD0000269,31-07-2025,C00094,West,Men's Jacket,Apparel,4,88.09,352.36,Completed,Vivek Joshi
+ORD0000270,31-07-2025,C00139,North,Olive Oil 2L,Groceries,12,18.31,219.72,Completed,Meera Gupta
+ORD0000271,01-08-2025,C00079,West,Olive Oil 2L,Groceries,3,18.98,56.94,Completed,Riya Patel
+ORD0000272,01-08-2025,C00158,West,T-Shirt Pack,Apparel,1,26.26,26.26,Completed,Anjali Desai
+ORD0000273,02-08-2025,C00097,North,Cricket Bat,Sports,4,54.62,218.48,Completed,Arjun Singh
+ORD0000274,02-08-2025,C00031,West,Dumbbell Set,Sports,3,74.29,222.87,Completed,Vivek Joshi
+ORD0000275,02-08-2025,C00048,East,Yoga Mat,Sports,1,24.3,24.3,Completed,Amit Shah
+ORD0000276,03-08-2025,C00100,North,Water Purifier,Home Appliances,5,208.41,1042.05,Completed,Rohan Verma
+ORD0000277,04-08-2025,C00151,South,Bluetooth Speaker,Electronics,4,74.8,299.2,Completed,Suresh Iyer
+ORD0000278,05-08-2025,C00072,East,Men's Jacket,Apparel,2,76.69,153.38,Cancelled,Priya Sen
+ORD0000279,05-08-2025,C00057,North,Dumbbell Set,Sports,1,78.35,78.35,Completed,Arjun Singh
+ORD0000280,06-08-2025,C00008,West,Smart Watch,Electronics,3,169.36,508.08,Completed,Hardik Shah
+ORD0000281,08-08-2025,C00136,West,Laptop,Electronics,4,862.81,3451.24,Completed,Anjali Desai
+ORD0000282,08-08-2025,C00149,West,Bluetooth Speaker,Electronics,7,74.59,522.13,Completed,Riya Patel
+ORD0000283,10-08-2025,C00109,South,Tea Assortment,Groceries,10,10.69,106.9,Completed,Lakshmi Nair
+ORD0000284,10-08-2025,C00193,North,Air Fryer,Home Appliances,2,86.8,173.6,Returned,Rohan Verma
+ORD0000285,11-08-2025,C00070,South,Bed Frame,Furniture,1,392.26,392.26,Completed,Lakshmi Nair
+ORD0000286,11-08-2025,C00100,West,Air Fryer,Home Appliances,1,90.77,90.77,Completed,Pooja Trivedi
+ORD0000287,13-08-2025,C00079,South,Study Desk,Furniture,5,222.08,1110.4,Completed,Lakshmi Nair
+ORD0000288,13-08-2025,C00166,East,Air Fryer,Home Appliances,6,86.62,519.72,Completed,Amit Shah
+ORD0000289,14-08-2025,C00198,South,Office Chair,Furniture,6,153.61,921.66,Completed,Suresh Iyer
+ORD0000290,14-08-2025,C00031,South,Organic Rice 10kg,Groceries,14,22.12,309.68,Completed,Lakshmi Nair
+ORD0000291,15-08-2025,C00052,West,Olive Oil 2L,Groceries,14,17.39,243.46,Completed,Pooja Trivedi
+ORD0000292,15-08-2025,C00162,West,Snack Box,Groceries,8,12.81,102.48,Completed,Vivek Joshi
+ORD0000293,17-08-2025,C00089,West,Olive Oil 2L,Groceries,12,16.26,195.12,Returned,Riya Patel
+ORD0000294,20-08-2025,C00115,North,Tablet,Electronics,7,312.65,2188.55,Completed,Rohan Verma
+ORD0000295,20-08-2025,C00036,West,Yoga Mat,Sports,1,26.13,26.13,Completed,Pooja Trivedi
+ORD0000296,21-08-2025,C00106,South,Air Fryer,Home Appliances,7,91.18,638.26,Completed,Karthik Reddy
+ORD0000297,21-08-2025,C00041,West,Wireless Earbuds,Electronics,4,58.62,234.48,Completed,Pooja Trivedi
+ORD0000298,21-08-2025,C00135,East,Football,Sports,7,19.05,133.35,Completed,Neha Roy
+ORD0000299,22-08-2025,C00026,East,Mixer Grinder,Home Appliances,2,66.26,132.52,Completed,Priya Sen
+ORD0000300,23-08-2025,C00177,East,Smartphone,Electronics,3,494.55,1483.65,Completed,Neha Roy
+ORD0000301,24-08-2025,C00062,West,Water Purifier,Home Appliances,6,234.25,1405.5,Completed,Pooja Trivedi
+ORD0000302,25-08-2025,C00174,West,Bookshelf,Furniture,3,129.47,388.41,Completed,Riya Patel
+ORD0000303,25-08-2025,C00157,West,Organic Rice 10kg,Groceries,4,20.21,80.84,Completed,Karan Mehta
+ORD0000304,26-08-2025,C00182,East,Bookshelf,Furniture,7,120.06,840.42,Completed,Rahul Das
+ORD0000305,27-08-2025,C00126,East,Office Chair,Furniture,4,152.6,610.4,Cancelled,Amit Shah
+ORD0000306,28-08-2025,C00169,North,Laptop,Electronics,7,736.92,5158.44,Completed,Rohan Verma
+ORD0000307,30-08-2025,C00196,South,Denim Jeans,Apparel,1,52.18,52.18,Completed,Suresh Iyer
+ORD0000308,31-08-2025,C00059,North,Smart Watch,Electronics,3,180.15,540.45,Completed,Rohan Verma
+ORD0000309,01-09-2025,C00110,North,Denim Jeans,Apparel,1,45.22,45.22,Cancelled,Arjun Singh
+ORD0000310,02-09-2025,C00096,North,Bluetooth Speaker,Electronics,2,70.53,141.06,Completed,Simran Kaur
+ORD0000311,04-09-2025,C00067,West,Smartphone,Electronics,3,494.17,1482.51,Returned,Vivek Joshi
+ORD0000312,05-09-2025,C00121,East,Mixer Grinder,Home Appliances,5,63.2,316,Completed,Neha Roy
+ORD0000313,05-09-2025,C00065,South,Vacuum Cleaner,Home Appliances,7,182.3,1276.1,Cancelled,Karthik Reddy
+ORD0000314,06-09-2025,C00199,South,T-Shirt Pack,Apparel,1,24.63,24.63,Completed,Karthik Reddy
+ORD0000315,08-09-2025,C00021,West,T-Shirt Pack,Apparel,2,23.94,47.88,Completed,Pooja Trivedi
+ORD0000316,08-09-2025,C00077,South,Snack Box,Groceries,2,12.09,24.18,Completed,Suresh Iyer
+ORD0000317,09-09-2025,C00060,West,Smartphone,Electronics,3,428.16,1284.48,Completed,Anjali Desai
+ORD0000318,09-09-2025,C00152,West,Tablet,Electronics,7,329.11,2303.77,Completed,Riya Patel
+ORD0000319,10-09-2025,C00081,North,T-Shirt Pack,Apparel,5,23.39,116.95,Completed,Meera Gupta
+ORD0000320,10-09-2025,C00098,North,Yoga Mat,Sports,1,23.82,23.82,Completed,Meera Gupta
+ORD0000321,12-09-2025,C00179,East,Office Chair,Furniture,7,136.26,953.82,Returned,Priya Sen
+ORD0000322,12-09-2025,C00090,West,Women's Dress,Apparel,2,65.89,131.78,Completed,Karan Mehta
+ORD0000323,13-09-2025,C00151,East,Wireless Earbuds,Electronics,1,55.57,55.57,Completed,Priya Sen
+ORD0000324,13-09-2025,C00163,East,Olive Oil 2L,Groceries,14,17.19,240.66,Returned,Amit Shah
+ORD0000325,13-09-2025,C00146,East,Denim Jeans,Apparel,6,48.77,292.62,Completed,Neha Roy
+ORD0000326,14-09-2025,C00180,North,Microwave Oven,Home Appliances,3,149.94,449.82,Completed,Simran Kaur
+ORD0000327,15-09-2025,C00112,East,Dumbbell Set,Sports,4,68.5,274,Completed,Priya Sen
+ORD0000328,16-09-2025,C00108,West,Tablet,Electronics,5,315.59,1577.95,Cancelled,Riya Patel
+ORD0000329,17-09-2025,C00084,East,Office Chair,Furniture,6,150.34,902.04,Returned,Neha Roy
+ORD0000330,20-09-2025,C00123,South,Coffee Beans 1kg,Groceries,13,19.42,252.46,Returned,Lakshmi Nair
+ORD0000331,21-09-2025,C00187,East,Yoga Mat,Sports,1,22.95,22.95,Completed,Priya Sen
+ORD0000332,21-09-2025,C00162,West,Wireless Earbuds,Electronics,6,54.83,328.98,Completed,Anjali Desai
+ORD0000333,24-09-2025,C00064,West,Bluetooth Speaker,Electronics,4,73.2,292.8,Completed,Pooja Trivedi
+ORD0000334,24-09-2025,C00155,North,Bluetooth Speaker,Electronics,3,72.3,216.9,Completed,Meera Gupta
+ORD0000335,25-09-2025,C00173,East,Cricket Bat,Sports,3,54.47,163.41,Completed,Rahul Das
+ORD0000336,25-09-2025,C00131,West,Water Purifier,Home Appliances,3,230.03,690.09,Completed,Anjali Desai
+ORD0000337,25-09-2025,C00170,North,Sofa Set,Furniture,7,707.74,4954.18,Completed,Meera Gupta
+ORD0000338,25-09-2025,C00180,West,Smartphone,Electronics,1,487.21,487.21,Completed,Pooja Trivedi
+ORD0000339,27-09-2025,C00154,North,Sofa Set,Furniture,3,652.49,1957.47,Completed,Meera Gupta
+ORD0000340,28-09-2025,C00165,East,Smartphone,Electronics,3,411.06,1233.18,Cancelled,Rahul Das
+ORD0000341,29-09-2025,C00016,East,Wireless Earbuds,Electronics,2,62.68,125.36,Completed,Priya Sen
+ORD0000342,29-09-2025,C00140,East,Sofa Set,Furniture,7,683.29,4783.03,Completed,Rahul Das
+ORD0000343,29-09-2025,C00058,North,Cycling Helmet,Sports,2,48.62,97.24,Completed,Rohan Verma
+ORD0000344,01-10-2025,C00088,West,Organic Rice 10kg,Groceries,5,21.47,107.35,Completed,Vivek Joshi
+ORD0000345,01-10-2025,C00080,West,Bed Frame,Furniture,6,401.74,2410.44,Returned,Hardik Shah
+ORD0000346,01-10-2025,C00015,East,Smart Watch,Electronics,7,170.9,1196.3,Completed,Priya Sen
+ORD0000347,02-10-2025,C00064,South,Women's Dress,Apparel,6,59.31,355.86,Cancelled,Suresh Iyer
+ORD0000348,03-10-2025,C00032,East,Olive Oil 2L,Groceries,12,17.38,208.56,Returned,Amit Shah
+ORD0000349,04-10-2025,C00187,North,Vacuum Cleaner,Home Appliances,6,179.2,1075.2,Completed,Simran Kaur
+ORD0000350,05-10-2025,C00119,West,Dumbbell Set,Sports,1,73.88,73.88,Completed,Vivek Joshi
+ORD0000351,05-10-2025,C00099,West,Smart Watch,Electronics,2,189.16,378.32,Completed,Hardik Shah
+ORD0000352,06-10-2025,C00194,West,Study Desk,Furniture,6,196.15,1176.9,Completed,Vivek Joshi
+ORD0000353,07-10-2025,C00118,South,Coffee Beans 1kg,Groceries,7,18.74,131.18,Completed,Suresh Iyer
+ORD0000354,07-10-2025,C00143,West,Laptop,Electronics,3,799.41,2398.23,Returned,Pooja Trivedi
+ORD0000355,07-10-2025,C00070,West,Wireless Earbuds,Electronics,1,64.42,64.42,Completed,Hardik Shah
+ORD0000356,10-10-2025,C00084,East,Sofa Set,Furniture,6,705.6,4233.6,Completed,Amit Shah
+ORD0000357,10-10-2025,C00092,North,Tea Assortment,Groceries,12,9.18,110.16,Cancelled,Simran Kaur
+ORD0000358,11-10-2025,C00042,North,Vacuum Cleaner,Home Appliances,2,172.52,345.04,Completed,Rohan Verma
+ORD0000359,13-10-2025,C00155,East,Vacuum Cleaner,Home Appliances,4,165.61,662.44,Completed,Priya Sen
+ORD0000360,13-10-2025,C00095,North,Cycling Helmet,Sports,3,45.51,136.53,Completed,Simran Kaur
+ORD0000361,13-10-2025,C00014,North,Study Desk,Furniture,2,224.09,448.18,Completed,Simran Kaur
+ORD0000362,13-10-2025,C00017,West,Laptop,Electronics,3,840.49,2521.47,Completed,Karan Mehta
+ORD0000363,14-10-2025,C00181,North,Mixer Grinder,Home Appliances,4,76.85,307.4,Completed,Meera Gupta
+ORD0000364,15-10-2025,C00105,North,Laptop,Electronics,7,871.27,6098.89,Completed,Vikram Rana
+ORD0000365,15-10-2025,C00104,East,Men's Jacket,Apparel,5,77.16,385.8,Completed,Rahul Das
+ORD0000366,16-10-2025,C00047,North,Denim Jeans,Apparel,4,46.51,186.04,Completed,Vikram Rana
+ORD0000367,17-10-2025,C00172,North,Dumbbell Set,Sports,2,70.45,140.9,Completed,Arjun Singh
+ORD0000368,17-10-2025,C00184,North,Laptop,Electronics,1,855.63,855.63,Completed,Rohan Verma
+ORD0000369,17-10-2025,C00166,East,Running Shoes,Apparel,6,95.22,571.32,Cancelled,Neha Roy
+ORD0000370,17-10-2025,C00142,West,Tea Assortment,Groceries,13,9.07,117.91,Completed,Hardik Shah
+ORD0000371,19-10-2025,C00059,North,Mixer Grinder,Home Appliances,1,65.54,65.54,Completed,Vikram Rana
+ORD0000372,19-10-2025,C00112,South,Men's Jacket,Apparel,6,80.97,485.82,Completed,Karthik Reddy
+ORD0000373,19-10-2025,C00043,North,Cricket Bat,Sports,6,56.58,339.48,Completed,Vikram Rana
+ORD0000374,20-10-2025,C00103,North,Cricket Bat,Sports,5,57.84,289.2,Completed,Simran Kaur
+ORD0000375,22-10-2025,C00081,West,Running Shoes,Apparel,5,83.05,415.25,Completed,Hardik Shah
+ORD0000376,22-10-2025,C00034,West,Study Desk,Furniture,2,225.23,450.46,Completed,Pooja Trivedi
+ORD0000377,23-10-2025,C00097,North,T-Shirt Pack,Apparel,7,23.02,161.14,Returned,Rohan Verma
+ORD0000378,24-10-2025,C00136,North,Tablet,Electronics,1,338.22,338.22,Completed,Vikram Rana
+ORD0000379,27-10-2025,C00131,North,T-Shirt Pack,Apparel,3,24.01,72.03,Completed,Rohan Verma
+ORD0000380,29-10-2025,C00179,West,Microwave Oven,Home Appliances,4,152.94,611.76,Completed,Riya Patel
+ORD0000381,29-10-2025,C00106,South,Olive Oil 2L,Groceries,14,18.32,256.48,Completed,Suresh Iyer
+ORD0000382,30-10-2025,C00124,South,Coffee Beans 1kg,Groceries,5,21.72,108.6,Completed,Karthik Reddy
+ORD0000383,30-10-2025,C00160,West,Snack Box,Groceries,7,11.96,83.72,Completed,Pooja Trivedi
+ORD0000384,30-10-2025,C00182,West,Football,Sports,2,20.61,41.22,Completed,Riya Patel
+ORD0000385,31-10-2025,C00191,South,T-Shirt Pack,Apparel,7,24.78,173.46,Completed,Suresh Iyer
+ORD0000386,31-10-2025,C00144,West,Snack Box,Groceries,8,12.86,102.88,Completed,Anjali Desai
+ORD0000387,01-11-2025,C00089,West,Denim Jeans,Apparel,4,53.6,214.4,Cancelled,Vivek Joshi
+ORD0000388,02-11-2025,C00064,East,Bookshelf,Furniture,4,117.4,469.6,Completed,Rahul Das
+ORD0000389,03-11-2025,C00026,North,Vacuum Cleaner,Home Appliances,2,163.17,326.34,Cancelled,Arjun Singh
+ORD0000390,05-11-2025,C00080,East,Denim Jeans,Apparel,2,45.43,90.86,Completed,Amit Shah
+ORD0000391,06-11-2025,C00085,East,Cycling Helmet,Sports,7,46.95,328.65,Completed,Priya Sen
+ORD0000392,08-11-2025,C00139,North,Snack Box,Groceries,4,11.1,44.4,Completed,Vikram Rana
+ORD0000393,09-11-2025,C00170,East,Yoga Mat,Sports,5,23.5,117.5,Cancelled,Neha Roy
+ORD0000394,09-11-2025,C00088,West,Bluetooth Speaker,Electronics,4,67.93,271.72,Completed,Karan Mehta
+ORD0000395,09-11-2025,C00066,North,Office Chair,Furniture,2,150.33,300.66,Completed,Arjun Singh
+ORD0000396,10-11-2025,C00129,South,Study Desk,Furniture,5,221.88,1109.4,Completed,Suresh Iyer
+ORD0000397,10-11-2025,C00029,East,Study Desk,Furniture,5,204.47,1022.35,Completed,Rahul Das
+ORD0000398,10-11-2025,C00092,South,Organic Rice 10kg,Groceries,11,23.75,261.25,Cancelled,Lakshmi Nair
+ORD0000399,10-11-2025,C00098,West,Laptop,Electronics,5,810.84,4054.2,Completed,Hardik Shah
+ORD0000400,10-11-2025,C00188,North,Coffee Beans 1kg,Groceries,13,21.65,281.45,Completed,Meera Gupta
+ORD0000401,11-11-2025,C00028,East,Smartphone,Electronics,3,448.18,1344.54,Completed,Priya Sen
+ORD0000402,11-11-2025,C00191,North,Tablet,Electronics,2,304.86,609.72,Completed,Simran Kaur
+ORD0000403,11-11-2025,C00078,East,Women's Dress,Apparel,7,65.16,456.12,Cancelled,Rahul Das
+ORD0000404,11-11-2025,C00096,East,Organic Rice 10kg,Groceries,7,20.91,146.37,Completed,Neha Roy
+ORD0000405,12-11-2025,C00098,North,Sofa Set,Furniture,6,631.97,3791.82,Completed,Rohan Verma
+ORD0000406,12-11-2025,C00094,East,Study Desk,Furniture,3,221.12,663.36,Completed,Priya Sen
+ORD0000407,12-11-2025,C00122,North,Smart Watch,Electronics,2,179.6,359.2,Completed,Vikram Rana
+ORD0000408,13-11-2025,C00149,North,Study Desk,Furniture,5,213.02,1065.1,Completed,Arjun Singh
+ORD0000409,14-11-2025,C00054,East,Wireless Earbuds,Electronics,2,65.16,130.32,Completed,Priya Sen
+ORD0000410,14-11-2025,C00038,West,Office Chair,Furniture,2,148.18,296.36,Completed,Riya Patel
+ORD0000411,14-11-2025,C00039,South,Study Desk,Furniture,3,212.35,637.05,Completed,Suresh Iyer
+ORD0000412,15-11-2025,C00060,West,Water Purifier,Home Appliances,7,231.74,1622.18,Completed,Karan Mehta
+ORD0000413,16-11-2025,C00099,West,Organic Rice 10kg,Groceries,7,24.1,168.7,Completed,Hardik Shah
+ORD0000414,16-11-2025,C00162,East,Bluetooth Speaker,Electronics,3,75.58,226.74,Returned,Neha Roy
+ORD0000415,16-11-2025,C00108,West,Wireless Earbuds,Electronics,3,64.11,192.33,Completed,Pooja Trivedi
+ORD0000416,16-11-2025,C00137,North,Smart Watch,Electronics,4,195.55,782.2,Returned,Vikram Rana
+ORD0000417,17-11-2025,C00022,West,Bluetooth Speaker,Electronics,6,67.4,404.4,Completed,Pooja Trivedi
+ORD0000418,18-11-2025,C00112,West,Laptop,Electronics,3,830.7,2492.1,Completed,Vivek Joshi
+ORD0000419,19-11-2025,C00178,North,Microwave Oven,Home Appliances,2,137.63,275.26,Completed,Rohan Verma
+ORD0000420,20-11-2025,C00130,West,Wireless Earbuds,Electronics,5,56.32,281.6,Completed,Pooja Trivedi
+ORD0000421,20-11-2025,C00002,South,Organic Rice 10kg,Groceries,10,20.63,206.3,Cancelled,Suresh Iyer
+ORD0000422,21-11-2025,C00017,West,Organic Rice 10kg,Groceries,11,20.94,230.34,Completed,Anjali Desai
+ORD0000423,22-11-2025,C00158,East,Coffee Beans 1kg,Groceries,2,21.68,43.36,Completed,Amit Shah
+ORD0000424,24-11-2025,C00009,East,Water Purifier,Home Appliances,5,216.31,1081.55,Completed,Priya Sen
+ORD0000425,24-11-2025,C00090,North,Vacuum Cleaner,Home Appliances,2,163.62,327.24,Completed,Vikram Rana
+ORD0000426,25-11-2025,C00165,North,Denim Jeans,Apparel,4,48.36,193.44,Completed,Simran Kaur
+ORD0000427,25-11-2025,C00120,North,Men's Jacket,Apparel,3,92.18,276.54,Completed,Meera Gupta
+ORD0000428,25-11-2025,C00064,East,Organic Rice 10kg,Groceries,12,23.98,287.76,Cancelled,Neha Roy
+ORD0000429,26-11-2025,C00025,East,Dumbbell Set,Sports,2,73.03,146.06,Completed,Amit Shah
+ORD0000430,27-11-2025,C00068,East,Bluetooth Speaker,Electronics,5,70.03,350.15,Completed,Rahul Das
+ORD0000431,27-11-2025,C00036,North,Cycling Helmet,Sports,3,41.34,124.02,Completed,Simran Kaur
+ORD0000432,28-11-2025,C00180,North,Yoga Mat,Sports,3,27.44,82.32,Completed,Vikram Rana
+ORD0000433,28-11-2025,C00062,North,Tablet,Electronics,7,314.68,2202.76,Completed,Simran Kaur
+ORD0000434,29-11-2025,C00090,West,Cycling Helmet,Sports,2,40.85,81.7,Returned,Vivek Joshi
+ORD0000435,29-11-2025,C00141,South,Football,Sports,3,22,66,Completed,Suresh Iyer
+ORD0000436,29-11-2025,C00175,East,Study Desk,Furniture,6,197.32,1183.92,Completed,Amit Shah
+ORD0000437,01-12-2025,C00112,West,Smartphone,Electronics,4,455.92,1823.68,Cancelled,Karan Mehta
+ORD0000438,01-12-2025,C00142,East,Men's Jacket,Apparel,6,87.16,522.96,Completed,Neha Roy
+ORD0000439,01-12-2025,C00126,East,Running Shoes,Apparel,1,91.49,91.49,Completed,Priya Sen
+ORD0000440,02-12-2025,C00031,East,Women's Dress,Apparel,6,58.97,353.82,Completed,Neha Roy
+ORD0000441,02-12-2025,C00196,West,Dumbbell Set,Sports,1,71.96,71.96,Completed,Hardik Shah
+ORD0000442,02-12-2025,C00174,West,Microwave Oven,Home Appliances,4,152.15,608.6,Completed,Karan Mehta
+ORD0000443,03-12-2025,C00132,North,Coffee Beans 1kg,Groceries,5,20.53,102.65,Completed,Vikram Rana
+ORD0000444,03-12-2025,C00118,West,Vacuum Cleaner,Home Appliances,4,179.81,719.24,Completed,Hardik Shah
+ORD0000445,03-12-2025,C00012,West,Water Purifier,Home Appliances,7,212.92,1490.44,Completed,Anjali Desai
+ORD0000446,03-12-2025,C00064,West,Wireless Earbuds,Electronics,1,55.42,55.42,Completed,Riya Patel
+ORD0000447,04-12-2025,C00013,West,Bed Frame,Furniture,7,382.78,2679.46,Completed,Vivek Joshi
+ORD0000448,04-12-2025,C00130,East,Women's Dress,Apparel,4,61.36,245.44,Completed,Neha Roy
+ORD0000449,04-12-2025,C00043,North,Laptop,Electronics,4,782.84,3131.36,Completed,Simran Kaur
+ORD0000450,07-12-2025,C00081,West,Smart Watch,Electronics,5,184.54,922.7,Completed,Vivek Joshi
+ORD0000451,08-12-2025,C00133,West,Cricket Bat,Sports,1,60.05,60.05,Completed,Pooja Trivedi
+ORD0000452,08-12-2025,C00141,West,Bookshelf,Furniture,1,123.15,123.15,Completed,Hardik Shah
+ORD0000453,09-12-2025,C00065,South,Dumbbell Set,Sports,7,71.48,500.36,Completed,Lakshmi Nair
+ORD0000454,09-12-2025,C00147,South,Tablet,Electronics,1,329.95,329.95,Cancelled,Karthik Reddy
+ORD0000455,09-12-2025,C00052,West,Bed Frame,Furniture,7,420.59,2944.13,Completed,Pooja Trivedi
+ORD0000456,10-12-2025,C00151,East,Study Desk,Furniture,4,198.98,795.92,Completed,Priya Sen
+ORD0000457,11-12-2025,C00063,North,Denim Jeans,Apparel,2,51.75,103.5,Completed,Rohan Verma
+ORD0000458,12-12-2025,C00121,North,Olive Oil 2L,Groceries,10,16.55,165.5,Completed,Simran Kaur
+ORD0000459,13-12-2025,C00185,East,Bluetooth Speaker,Electronics,2,69.65,139.3,Returned,Amit Shah
+ORD0000460,13-12-2025,C00014,North,Tea Assortment,Groceries,13,10.19,132.47,Completed,Simran Kaur
+ORD0000461,14-12-2025,C00103,North,Running Shoes,Apparel,2,82.06,164.12,Completed,Arjun Singh
+ORD0000462,14-12-2025,C00015,North,Sofa Set,Furniture,4,597.17,2388.68,Completed,Vikram Rana
+ORD0000463,14-12-2025,C00149,West,Microwave Oven,Home Appliances,4,157.44,629.76,Completed,Vivek Joshi
+ORD0000464,14-12-2025,C00095,North,Smartphone,Electronics,3,415.75,1247.25,Completed,Meera Gupta
+ORD0000465,15-12-2025,C00085,North,Football,Sports,7,21.79,152.53,Completed,Vikram Rana
+ORD0000466,15-12-2025,C00083,West,Mixer Grinder,Home Appliances,2,67.75,135.5,Completed,Vivek Joshi
+ORD0000467,16-12-2025,C00148,East,Bluetooth Speaker,Electronics,6,71.49,428.94,Completed,Priya Sen
+ORD0000468,16-12-2025,C00128,North,Bookshelf,Furniture,7,116.14,812.98,Completed,Meera Gupta
+ORD0000469,16-12-2025,C00128,South,Sofa Set,Furniture,3,662.76,1988.28,Completed,Suresh Iyer
+ORD0000470,16-12-2025,C00136,North,Denim Jeans,Apparel,1,50.74,50.74,Completed,Simran Kaur
+ORD0000471,17-12-2025,C00198,North,Running Shoes,Apparel,1,92.32,92.32,Completed,Meera Gupta
+ORD0000472,18-12-2025,C00197,East,Tea Assortment,Groceries,14,10.28,143.92,Cancelled,Amit Shah
+ORD0000473,18-12-2025,C00102,South,Women's Dress,Apparel,6,55.21,331.26,Completed,Suresh Iyer
+ORD0000474,18-12-2025,C00172,West,Wireless Earbuds,Electronics,4,55.81,223.24,Completed,Karan Mehta
+ORD0000475,19-12-2025,C00042,East,Cricket Bat,Sports,5,55.49,277.45,Completed,Neha Roy
+ORD0000476,19-12-2025,C00020,East,Women's Dress,Apparel,4,61.98,247.92,Completed,Amit Shah
+ORD0000477,20-12-2025,C00184,North,Dumbbell Set,Sports,5,76.26,381.3,Completed,Arjun Singh
+ORD0000478,20-12-2025,C00123,West,Microwave Oven,Home Appliances,6,153.06,918.36,Completed,Pooja Trivedi
+ORD0000479,20-12-2025,C00055,South,Denim Jeans,Apparel,7,49.46,346.22,Completed,Lakshmi Nair
+ORD0000480,21-12-2025,C00183,West,Dumbbell Set,Sports,6,78.36,470.16,Completed,Anjali Desai
+ORD0000481,21-12-2025,C00157,East,Microwave Oven,Home Appliances,1,156.61,156.61,Completed,Priya Sen
+ORD0000482,22-12-2025,C00113,North,Denim Jeans,Apparel,1,52.05,52.05,Completed,Vikram Rana
+ORD0000483,22-12-2025,C00050,North,Coffee Beans 1kg,Groceries,6,20.45,122.7,Completed,Rohan Verma
+ORD0000484,22-12-2025,C00117,West,Laptop,Electronics,4,823.74,3294.96,Completed,Pooja Trivedi
+ORD0000485,22-12-2025,C00136,North,Bed Frame,Furniture,4,431.04,1724.16,Completed,Simran Kaur
+ORD0000486,23-12-2025,C00006,West,Wireless Earbuds,Electronics,4,56.88,227.52,Completed,Hardik Shah
+ORD0000487,23-12-2025,C00074,North,Olive Oil 2L,Groceries,4,18.92,75.68,Completed,Vikram Rana
+ORD0000488,25-12-2025,C00069,West,Tea Assortment,Groceries,13,9.85,128.05,Completed,Anjali Desai
+ORD0000489,25-12-2025,C00086,West,Yoga Mat,Sports,7,26.88,188.16,Completed,Anjali Desai
+ORD0000490,25-12-2025,C00137,West,Smart Watch,Electronics,3,163.7,491.1,Completed,Hardik Shah
+ORD0000491,26-12-2025,C00116,North,Yoga Mat,Sports,4,27.3,109.2,Completed,Rohan Verma
+ORD0000492,28-12-2025,C00108,North,Men's Jacket,Apparel,3,93.28,279.84,Completed,Simran Kaur
+ORD0000493,29-12-2025,C00086,East,Snack Box,Groceries,11,12.48,137.28,Cancelled,Amit Shah
+ORD0000494,29-12-2025,C00093,West,Men's Jacket,Apparel,2,86.81,173.62,Completed,Hardik Shah
+ORD0000495,29-12-2025,C00186,North,Water Purifier,Home Appliances,4,202.88,811.52,Completed,Meera Gupta
+ORD0000496,30-12-2025,C00110,West,Bluetooth Speaker,Electronics,7,75.22,526.54,Completed,Anjali Desai
+ORD0000497,31-12-2025,C00076,East,Smartphone,Electronics,1,454.23,454.23,Completed,Rahul Das
+ORD0000498,31-12-2025,C00033,West,Denim Jeans,Apparel,6,48.43,290.58,Cancelled,Hardik Shah
+ORD0000499,31-12-2025,C00170,North,Coffee Beans 1kg,Groceries,4,19.46,77.84,Completed,Vikram Rana
+ORD0000500,31-12-2025,C00056,North,Tablet,Electronics,4,326.95,1307.8,Completed,Meera Gupta

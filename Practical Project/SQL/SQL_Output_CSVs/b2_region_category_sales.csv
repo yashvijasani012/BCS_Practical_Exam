@@ -1,0 +1,25 @@
+Region,Category,completed_sales
+East,Apparel,5265.40
+East,Electronics,15749.19
+East,Furniture,21911.01
+East,Groceries,483.67
+East,Home Appliances,5321.64
+East,Sports,2738.89
+North,Apparel,5574.51
+North,Electronics,40939.22
+North,Furniture,32495.73
+North,Groceries,2552.30
+North,Home Appliances,12993.62
+North,Sports,5048.49
+South,Apparel,3228.17
+South,Electronics,9817.15
+South,Furniture,8511.41
+South,Groceries,2148.55
+South,Home Appliances,3091.63
+South,Sports,608.40
+West,Apparel,2280.36
+West,Electronics,60208.61
+West,Furniture,15622.62
+West,Groceries,2380.34
+West,Home Appliances,13430.36
+West,Sports,4100.43
